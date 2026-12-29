@@ -1,4 +1,4 @@
-## Synthetic Learning Data and Explainable Learning Recommendation Workflow
+## SkillPilotAI and Explainable Learning Recommendation Workflow
 
 [![Python 3.14](https://img.shields.io/badge/Python-3.14-blue.svg)](https://www.python.org/)
 [![Database](https://img.shields.io/badge/Database-SQLite3-green.svg)](https://www.sqlite.org/)
@@ -10,7 +10,7 @@
 
 ## 1. Project Overview
 
- **AI Learning Recommendation Engine** is an end-to-end, local-first platform that calculates temporal-safe learner skill mastery, strictly enforces prerequisite gates, and delivers explainable activity recommendations with transparent reason codes.
+ **SkillPilotAI** is an AI Learning Recommendation Engine,end-to-end, local-first platform that calculates temporal-safe learner skill mastery, strictly enforces prerequisite gates, and delivers explainable activity recommendations with transparent reason codes.
 
 Key capabilities:
 1. **Deterministic Telemetry Generation**: Generates 10 relational entities from small development cohorts up to **500,000 attempts** using fixed seed `20261022` with 100% SHA-256 reproducibility.
